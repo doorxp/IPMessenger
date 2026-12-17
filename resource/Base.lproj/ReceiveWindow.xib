@@ -50,13 +50,13 @@
                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                 <subviews>
                     <box title="Message from..." translatesAutoresizingMaskIntoConstraints="NO" id="11">
-                        <rect key="frame" x="37" y="266" width="335" height="91"/>
+                        <rect key="frame" x="37" y="265" width="335" height="92"/>
                         <view key="contentView" id="2fo-9h-xYF">
-                            <rect key="frame" x="4" y="5" width="327" height="69"/>
+                            <rect key="frame" x="4" y="5" width="327" height="70"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <textField focusRingType="none" verticalHuggingPriority="750" preferredMaxLayoutWidth="0.0" translatesAutoresizingMaskIntoConstraints="NO" id="9">
-                                    <rect key="frame" x="130" y="53" width="68" height="15"/>
+                                    <rect key="frame" x="130" y="54" width="68" height="15"/>
                                     <textFieldCell key="cell" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" alignment="center" title="UserName" id="186">
                                         <font key="font" metaFont="cellTitle"/>
                                         <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -64,13 +64,13 @@
                                     </textFieldCell>
                                 </textField>
                                 <box borderType="line" title="Box" transparent="YES" translatesAutoresizingMaskIntoConstraints="NO" id="eil-Rc-QF6">
-                                    <rect key="frame" x="-3" y="7" width="333" height="46"/>
+                                    <rect key="frame" x="-3" y="7" width="333" height="47"/>
                                     <view key="contentView" id="IK2-tl-dmL">
-                                        <rect key="frame" x="4" y="5" width="325" height="26"/>
+                                        <rect key="frame" x="4" y="5" width="325" height="27"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <subviews>
                                             <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" preferredMaxLayoutWidth="0.0" translatesAutoresizingMaskIntoConstraints="NO" id="5">
-                                                <rect key="frame" x="49" y="6" width="228" height="14"/>
+                                                <rect key="frame" x="49" y="7" width="228" height="14"/>
                                                 <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="Sunday, September 2, 2001 at 9:47:12 AM" id="185">
                                                     <dateFormatter key="formatter" dateStyle="full" timeStyle="medium" id="16"/>
                                                     <font key="font" metaFont="smallSystem"/>
@@ -79,8 +79,8 @@
                                                 </textFieldCell>
                                             </textField>
                                             <button toolTip="Save message to Alternate Log File" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="19">
-                                                <rect key="frame" x="276" y="-4" width="32" height="33"/>
-                                                <buttonCell key="cell" type="bevel" bezelStyle="regularSquare" image="AltLog" imagePosition="only" alignment="center" enabled="NO" borderStyle="border" inset="2" id="190">
+                                                <rect key="frame" x="275" y="-4" width="33" height="34"/>
+                                                <buttonCell key="cell" type="bevel" bezelStyle="regularSquare" image="bubble.left.and.exclamationmark.bubble.right" catalog="system" imagePosition="only" alignment="center" enabled="NO" borderStyle="border" inset="2" id="190">
                                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                                     <font key="font" metaFont="label"/>
                                                 </buttonCell>
@@ -107,7 +107,7 @@
                                 <constraint firstItem="eil-Rc-QF6" firstAttribute="trailing" secondItem="2fo-9h-xYF" secondAttribute="trailing" id="FoV-7U-82r"/>
                                 <constraint firstItem="eil-Rc-QF6" firstAttribute="leading" secondItem="2fo-9h-xYF" secondAttribute="leading" id="ah4-Sp-Hi0"/>
                                 <constraint firstItem="9" firstAttribute="top" secondItem="2fo-9h-xYF" secondAttribute="top" constant="20" symbolic="YES" id="mQW-aC-Sve"/>
-                                <constraint firstAttribute="bottom" secondItem="eil-Rc-QF6" secondAttribute="bottom" constant="20" symbolic="YES" id="mvj-d2-vRO"/>
+                                <constraint firstAttribute="bottom" secondItem="eil-Rc-QF6" secondAttribute="bottom" constant="11" symbolic="YES" id="mvj-d2-vRO"/>
                                 <constraint firstItem="9" firstAttribute="centerX" secondItem="2fo-9h-xYF" secondAttribute="centerX" id="whq-RB-u8U"/>
                                 <constraint firstItem="eil-Rc-QF6" firstAttribute="top" secondItem="9" secondAttribute="bottom" id="yZT-4q-LQc"/>
                             </constraints>
@@ -115,15 +115,15 @@
                         <font key="titleFont" metaFont="system"/>
                     </box>
                     <box verticalHuggingPriority="249" borderType="line" translatesAutoresizingMaskIntoConstraints="NO" id="hLv-4q-sU5">
-                        <rect key="frame" x="37" y="76" width="335" height="194"/>
+                        <rect key="frame" x="37" y="76" width="335" height="193"/>
                         <view key="contentView" id="kyr-wO-uvl">
-                            <rect key="frame" x="4" y="5" width="327" height="174"/>
+                            <rect key="frame" x="4" y="5" width="327" height="173"/>
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <scrollView horizontalHuggingPriority="249" verticalHuggingPriority="249" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="93">
-                                    <rect key="frame" x="0.0" y="0.0" width="327" height="174"/>
+                                    <rect key="frame" x="0.0" y="0.0" width="327" height="173"/>
                                     <clipView key="contentView" copiesOnScroll="NO" id="ixa-aP-Ca5">
-                                        <rect key="frame" x="1" y="1" width="325" height="172"/>
+                                        <rect key="frame" x="1" y="1" width="325" height="171"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <subviews>
                                             <customView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="92" customClass="ReceiveMessageView">
@@ -138,12 +138,12 @@
                                         <autoresizingMask key="autoresizingMask"/>
                                     </scroller>
                                     <scroller key="verticalScroller" wantsLayer="YES" verticalHuggingPriority="750" doubleValue="1" horizontal="NO" id="212">
-                                        <rect key="frame" x="310" y="1" width="16" height="172"/>
+                                        <rect key="frame" x="310" y="1" width="16" height="171"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                     </scroller>
                                 </scrollView>
                                 <button imageHugsTitle="YES" horizontalHuggingPriority="249" verticalHuggingPriority="249" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="37">
-                                    <rect key="frame" x="0.0" y="-1" width="327" height="176"/>
+                                    <rect key="frame" x="0.0" y="-1" width="327" height="175"/>
                                     <buttonCell key="cell" type="smallSquare" title="Open" bezelStyle="smallSquare" alignment="center" borderStyle="border" inset="2" id="191">
                                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                         <font key="font" metaFont="system"/>
@@ -175,8 +175,8 @@ DQ
                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                             <subviews>
                                 <button toolTip="Open/Close Attachments Drawer" imageHugsTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="119">
-                                    <rect key="frame" x="17" y="-2" width="32" height="27"/>
-                                    <buttonCell key="cell" type="bevel" bezelStyle="regularSquare" image="Attach" imagePosition="only" alignment="center" enabled="NO" borderStyle="border" inset="2" id="192">
+                                    <rect key="frame" x="17" y="-2" width="28" height="27"/>
+                                    <buttonCell key="cell" type="bevel" bezelStyle="regularSquare" image="paperclip" catalog="system" imagePosition="only" alignment="center" enabled="NO" borderStyle="border" inset="2" id="192">
                                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                         <font key="font" metaFont="label"/>
                                     </buttonCell>
@@ -655,7 +655,7 @@ DQ
         </window>
     </objects>
     <resources>
-        <image name="AltLog" width="16" height="16"/>
-        <image name="Attach" width="16" height="16"/>
+        <image name="bubble.left.and.exclamationmark.bubble.right" catalog="system" width="23" height="17"/>
+        <image name="paperclip" catalog="system" width="15" height="17"/>
     </resources>
 </document>

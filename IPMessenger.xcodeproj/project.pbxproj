@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1D41718030D3834800135DE5 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717C30D3834800135DE5 /* AppIcon.icon */; };
+		1D41718130D3834800135DE5 /* AppIcon_AbsenceReverse.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717E30D3834800135DE5 /* AppIcon_AbsenceReverse.icon */; };
+		1D41718230D3834800135DE5 /* AppIcon_Absence.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717D30D3834800135DE5 /* AppIcon_Absence.icon */; };
+		1D41718330D3834800135DE5 /* AppIcon_Reverse.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717F30D3834800135DE5 /* AppIcon_Reverse.icon */; };
 		1D6B287A30245C39009DBD2A /* NoticeDialog.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1D6B287130245C39009DBD2A /* NoticeDialog.xib */; };
 		1D6B287B30245C39009DBD2A /* PortChangeDialog.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1D6B287230245C39009DBD2A /* PortChangeDialog.xib */; };
 		1D6B287C30245C39009DBD2A /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1D6B287030245C39009DBD2A /* MainMenu.xib */; };
@@ -23,6 +27,7 @@
 		5472138F19384A5C000FA01B /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F799CF7E10EE727500773B8C /* SystemConfiguration.framework */; };
 		5472139219384BF6000FA01B /* pinyin.c in Sources */ = {isa = PBXBuildFile; fileRef = 5472139019384BF6000FA01B /* pinyin.c */; };
 		5472139319384BF6000FA01B /* pinyin.h in Headers */ = {isa = PBXBuildFile; fileRef = 5472139119384BF6000FA01B /* pinyin.h */; };
+		A11CB0010000000000000001 /* AttachmentCallbackRelay.m in Sources */ = {isa = PBXBuildFile; fileRef = A11CB0010000000000000002 /* AttachmentCallbackRelay.m */; };
 		F7196E9013842A5300BE747B /* LogConvertController.h in Headers */ = {isa = PBXBuildFile; fileRef = F7196E8E13842A5300BE747B /* LogConvertController.h */; };
 		F7196E9113842A5300BE747B /* LogConvertController.m in Sources */ = {isa = PBXBuildFile; fileRef = F7196E8F13842A5300BE747B /* LogConvertController.m */; };
 		F734531A0C454622001D5375 /* SendControl.h in Headers */ = {isa = PBXBuildFile; fileRef = F5269D350203CE5501A86403 /* SendControl.h */; };
@@ -51,13 +56,6 @@
 		F73453320C454622001D5375 /* AttachStatusControl.h in Headers */ = {isa = PBXBuildFile; fileRef = F5411AE50387AF0001B5C499 /* AttachStatusControl.h */; };
 		F73453330C454622001D5375 /* AttachmentFile.h in Headers */ = {isa = PBXBuildFile; fileRef = F52567A603A2026001DDF8B6 /* AttachmentFile.h */; };
 		F73453350C454622001D5375 /* RecvMessage.h in Headers */ = {isa = PBXBuildFile; fileRef = F7FA4CA103C5A67300F04150 /* RecvMessage.h */; };
-		F734533D0C454622001D5375 /* IPMsg.icns in Resources */ = {isa = PBXBuildFile; fileRef = F538AD5A0275CC1401A86404 /* IPMsg.icns */; };
-		F734533E0C454622001D5375 /* IPMsgAbsence.icns in Resources */ = {isa = PBXBuildFile; fileRef = F538AD5B0275CC1401A86404 /* IPMsgAbsence.icns */; };
-		F734533F0C454622001D5375 /* IPMsgAbsenceReverse.icns in Resources */ = {isa = PBXBuildFile; fileRef = 64C55AB80278E2F900F306A7 /* IPMsgAbsenceReverse.icns */; };
-		F73453400C454622001D5375 /* IPMsgReverse.icns in Resources */ = {isa = PBXBuildFile; fileRef = 64C55AB70278E2F900F306A7 /* IPMsgReverse.icns */; };
-		F73453420C454622001D5375 /* AltLog.icns in Resources */ = {isa = PBXBuildFile; fileRef = F5FEFAD003AB352701F0AD6A /* AltLog.icns */; };
-		F73453430C454622001D5375 /* Attach.icns in Resources */ = {isa = PBXBuildFile; fileRef = F5FEFAD203AB3F7701F0AD6A /* Attach.icns */; };
-		F73453440C454622001D5375 /* AttachS.tiff in Resources */ = {isa = PBXBuildFile; fileRef = F5FEFAD603AB49DB01F0AD6A /* AttachS.tiff */; };
 		F73453470C454622001D5375 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; settings = {ATTRIBUTES = (); }; };
 		F73453480C454622001D5375 /* SendControl.m in Sources */ = {isa = PBXBuildFile; fileRef = F5269D360203CE5501A86403 /* SendControl.m */; };
 		F73453490C454622001D5375 /* AppControl.m in Sources */ = {isa = PBXBuildFile; fileRef = F5269D3A0203CED401A86403 /* AppControl.m */; };
@@ -79,7 +77,6 @@
 		F73453590C454622001D5375 /* AttachmentServer.m in Sources */ = {isa = PBXBuildFile; fileRef = F51E8DF30326721501A80003 /* AttachmentServer.m */; };
 		F734535A0C454622001D5375 /* Attachment.m in Sources */ = {isa = PBXBuildFile; fileRef = F51E8DFC0326754901A80003 /* Attachment.m */; };
 		F734535C0C454622001D5375 /* AttachmentClient.m in Sources */ = {isa = PBXBuildFile; fileRef = F53330F00369A757012E428F /* AttachmentClient.m */; };
-		A11CB0010000000000000001 /* AttachmentCallbackRelay.m in Sources */ = {isa = PBXBuildFile; fileRef = A11CB0010000000000000002 /* AttachmentCallbackRelay.m */; };
 		F734535D0C454622001D5375 /* DebugLog.m in Sources */ = {isa = PBXBuildFile; fileRef = F57BE9FD037DF9E901F89D99 /* DebugLog.m */; };
 		F734535E0C454622001D5375 /* NSStringIPMessenger.m in Sources */ = {isa = PBXBuildFile; fileRef = F5A78373037E820401C10C8C /* NSStringIPMessenger.m */; };
 		F734535F0C454622001D5375 /* AttachStatusControl.m in Sources */ = {isa = PBXBuildFile; fileRef = F5411AE60387AF0001B5C499 /* AttachStatusControl.m */; };
@@ -214,6 +211,10 @@
 /* Begin PBXFileReference section */
 		1D1893062536EA3E00C62361 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1D1D518114F208F800528526 /* README */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = README; sourceTree = "<group>"; };
+		1D41717C30D3834800135DE5 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		1D41717D30D3834800135DE5 /* AppIcon_Absence.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon_Absence.icon; sourceTree = "<group>"; };
+		1D41717E30D3834800135DE5 /* AppIcon_AbsenceReverse.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon_AbsenceReverse.icon; sourceTree = "<group>"; };
+		1D41717F30D3834800135DE5 /* AppIcon_Reverse.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon_Reverse.icon; sourceTree = "<group>"; };
 		1D6B287530245C39009DBD2A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/ReceiveWindow.strings; sourceTree = "<group>"; };
 		1D6B287630245C39009DBD2A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/SendWindow.strings; sourceTree = "<group>"; };
 		1D6B287730245C39009DBD2A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/PortChangeDialog.strings; sourceTree = "<group>"; };
@@ -252,12 +253,12 @@
 		64A845CF02EB14CD00A80003 /* SendMessageView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SendMessageView.h; sourceTree = "<group>"; };
 		64A845D002EB14CD00A80003 /* SendMessageView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SendMessageView.m; sourceTree = "<group>"; };
 		64C4C4920272FF5300A86403 /* PrefControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PrefControl.m; sourceTree = "<group>"; };
-		64C55AB70278E2F900F306A7 /* IPMsgReverse.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = IPMsgReverse.icns; sourceTree = "<group>"; };
-		64C55AB80278E2F900F306A7 /* IPMsgAbsenceReverse.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = IPMsgAbsenceReverse.icns; sourceTree = "<group>"; };
 		64CD0450027F05C200C69EE8 /* LogManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LogManager.h; sourceTree = "<group>"; };
 		64CD0451027F05C200C69EE8 /* LogManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LogManager.m; sourceTree = "<group>"; };
 		64DAAE0B02A0BDE2001FC8E1 /* RetryInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RetryInfo.h; sourceTree = "<group>"; };
 		64DAAE0C02A0BDE2001FC8E1 /* RetryInfo.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RetryInfo.m; sourceTree = "<group>"; };
+		A11CB0010000000000000002 /* AttachmentCallbackRelay.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachmentCallbackRelay.m; sourceTree = "<group>"; };
+		A11CB0010000000000000003 /* AttachmentCallbackRelay.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttachmentCallbackRelay.h; sourceTree = "<group>"; };
 		F51E8DF20326721501A80003 /* AttachmentServer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttachmentServer.h; sourceTree = "<group>"; };
 		F51E8DF30326721501A80003 /* AttachmentServer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachmentServer.m; sourceTree = "<group>"; };
 		F51E8DF6032673F001A80003 /* Attachment.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Attachment.h; sourceTree = "<group>"; };
@@ -286,19 +287,12 @@
 		F52F17710344A90101A80003 /* DebugLog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DebugLog.h; sourceTree = "<group>"; };
 		F53330EF0369A757012E428F /* AttachmentClient.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttachmentClient.h; sourceTree = "<group>"; };
 		F53330F00369A757012E428F /* AttachmentClient.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachmentClient.m; sourceTree = "<group>"; };
-		A11CB0010000000000000002 /* AttachmentCallbackRelay.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachmentCallbackRelay.m; sourceTree = "<group>"; };
-		A11CB0010000000000000003 /* AttachmentCallbackRelay.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttachmentCallbackRelay.h; sourceTree = "<group>"; };
-		F538AD5A0275CC1401A86404 /* IPMsg.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = IPMsg.icns; sourceTree = "<group>"; };
-		F538AD5B0275CC1401A86404 /* IPMsgAbsence.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = IPMsgAbsence.icns; sourceTree = "<group>"; };
 		F5411AE50387AF0001B5C499 /* AttachStatusControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttachStatusControl.h; sourceTree = "<group>"; };
 		F5411AE60387AF0001B5C499 /* AttachStatusControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttachStatusControl.m; sourceTree = "<group>"; };
 		F57BE9FD037DF9E901F89D99 /* DebugLog.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DebugLog.m; sourceTree = "<group>"; };
 		F599B3C8036A445D01A80003 /* IPMessenger.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IPMessenger.h; sourceTree = "<group>"; };
 		F5A78372037E820401C10C8C /* NSStringIPMessenger.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSStringIPMessenger.h; sourceTree = "<group>"; };
 		F5A78373037E820401C10C8C /* NSStringIPMessenger.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSStringIPMessenger.m; sourceTree = "<group>"; };
-		F5FEFAD003AB352701F0AD6A /* AltLog.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AltLog.icns; sourceTree = "<group>"; };
-		F5FEFAD203AB3F7701F0AD6A /* Attach.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Attach.icns; sourceTree = "<group>"; };
-		F5FEFAD603AB49DB01F0AD6A /* AttachS.tiff */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = AttachS.tiff; sourceTree = "<group>"; };
 		F7196E8E13842A5300BE747B /* LogConvertController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LogConvertController.h; sourceTree = "<group>"; };
 		F7196E8F13842A5300BE747B /* LogConvertController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LogConvertController.m; sourceTree = "<group>"; };
 		F734536C0C454622001D5375 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -540,13 +534,10 @@
 		F775679203CEBF4E00141840 /* Icons */ = {
 			isa = PBXGroup;
 			children = (
-				F5FEFAD003AB352701F0AD6A /* AltLog.icns */,
-				F5FEFAD203AB3F7701F0AD6A /* Attach.icns */,
-				F5FEFAD603AB49DB01F0AD6A /* AttachS.tiff */,
-				F538AD5A0275CC1401A86404 /* IPMsg.icns */,
-				64C55AB70278E2F900F306A7 /* IPMsgReverse.icns */,
-				F538AD5B0275CC1401A86404 /* IPMsgAbsence.icns */,
-				64C55AB80278E2F900F306A7 /* IPMsgAbsenceReverse.icns */,
+				1D41717C30D3834800135DE5 /* AppIcon.icon */,
+				1D41717D30D3834800135DE5 /* AppIcon_Absence.icon */,
+				1D41717E30D3834800135DE5 /* AppIcon_AbsenceReverse.icon */,
+				1D41717F30D3834800135DE5 /* AppIcon_Reverse.icon */,
 				F7E66CA61361A9120014B3D7 /* menu_normal.png */,
 				F7E66CA41361A9120014B3D7 /* menu_alternate.png */,
 				F7E66CA51361A9120014B3D7 /* menu_highlight.png */,
@@ -776,20 +767,17 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F734533D0C454622001D5375 /* IPMsg.icns in Resources */,
-				F734533E0C454622001D5375 /* IPMsgAbsence.icns in Resources */,
-				F734533F0C454622001D5375 /* IPMsgAbsenceReverse.icns in Resources */,
-				F73453400C454622001D5375 /* IPMsgReverse.icns in Resources */,
 				1D6B287A30245C39009DBD2A /* NoticeDialog.xib in Resources */,
 				1D6B288E30245C5A009DBD2A /* LogConvertDialog.xib in Resources */,
 				1D6B287B30245C39009DBD2A /* PortChangeDialog.xib in Resources */,
 				1D6B287C30245C39009DBD2A /* MainMenu.xib in Resources */,
 				1D6B287D30245C39009DBD2A /* ReceiveWindow.xib in Resources */,
 				1D6B287E30245C39009DBD2A /* SendWindow.xib in Resources */,
-				F73453420C454622001D5375 /* AltLog.icns in Resources */,
-				F73453430C454622001D5375 /* Attach.icns in Resources */,
-				F73453440C454622001D5375 /* AttachS.tiff in Resources */,
 				F743AB1311C10B7A003B098E /* dsa_pub.pem in Resources */,
+				1D41718030D3834800135DE5 /* AppIcon.icon in Resources */,
+				1D41718130D3834800135DE5 /* AppIcon_AbsenceReverse.icon in Resources */,
+				1D41718230D3834800135DE5 /* AppIcon_Absence.icon in Resources */,
+				1D41718330D3834800135DE5 /* AppIcon_Reverse.icon in Resources */,
 				F7E66CA71361A9120014B3D7 /* menu_alternate.png in Resources */,
 				F7E66CA81361A9120014B3D7 /* menu_highlight.png in Resources */,
 				F7E66CA91361A9120014B3D7 /* menu_normal.png in Resources */,
@@ -1011,6 +999,8 @@
 		F73453670C454622001D5375 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -1033,7 +1023,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 12.0;
-				MARKETING_VERSION = 7.0.2;
+				MARKETING_VERSION = 7.0.3;
 				OTHER_CFLAGS = "";
 				OTHER_LDFLAGS = "";
 				PRODUCT_BUNDLE_IDENTIFIER = IPMessenger;
@@ -1049,6 +1039,8 @@
 		F73453680C454622001D5375 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -1069,7 +1061,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 12.0;
-				MARKETING_VERSION = 7.0.2;
+				MARKETING_VERSION = 7.0.3;
 				OTHER_LDFLAGS = "";
 				PRODUCT_BUNDLE_IDENTIFIER = IPMessenger;
 				PRODUCT_NAME = IPMessenger;

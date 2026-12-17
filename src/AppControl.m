@@ -43,12 +43,13 @@
 		self.receiveQueue			= [[NSMutableArray alloc] init];
 		self.receiveQueueLock		= [[NSLock alloc] init];
 		self.iconToggleTimer			= nil;
-		self.iconNormal				= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"IPMsg" ofType:@"icns"]];
-		self.iconNormalReverse		= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"IPMsgReverse" ofType:@"icns"]];
-		self.iconAbsence				= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"IPMsgAbsence" ofType:@"icns"]];
-		self.iconAbsenceReverse		= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"IPMsgAbsenceReverse" ofType:@"icns"]];
+		self.iconNormal = [NSImage imageNamed:NSImageNameApplicationIcon];
+        self.iconNormalReverse            = [NSImage imageNamed:@"AppIcon_Reverse"];
+        self.iconAbsence                = [NSImage imageNamed:@"AppIcon_Absence"];
+        self.iconAbsenceReverse            = [NSImage imageNamed:@"AppIcon_AbsenceReverse"];
 		self.lastDockDraggedDate		= nil;
 		self.lastDockDraggedWindow	= nil;
+        
 		self.iconSmallNormal			= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_normal" ofType:@"png"]];
 		self.iconSmallNormalReverse	= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_highlight" ofType:@"png"]];
 		self.iconSmallAbsence		= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_normal" ofType:@"png"]];
@@ -256,7 +257,7 @@
 		[NSApp setApplicationIconImage:_iconNormal];
         _statusBarItem.button.image = _iconSmallNormal;
 	} else {
-		[NSApp setApplicationIconImage:_iconAbsence];
+		[NSApp setApplicationIconImage:(_iconAbsence ?: _iconNormal)];
         _statusBarItem.button.image = _iconSmallAbsence;
 	}
 
@@ -278,17 +279,13 @@
 - (void)initStatusBar {
 	if (_statusBarItem == nil) {
 		// ステータスバーアイテムの初期化
-		self.statusBarItem = [[NSStatusBar systemStatusBar] statusItemWithLength:NSVariableStatusItemLength];
+		self.statusBarItem = [NSStatusBar.systemStatusBar statusItemWithLength:NSVariableStatusItemLength];
         _statusBarItem.button.title = @"";
         _statusBarItem.button.image = _iconNormal;
         _statusBarItem.button.alternateImage = _iconSmallAlaternate;
         _statusBarItem.button.cell.highlighted = true;
         
-//		[_statusBarItem setTitle:@""];
-//		[_statusBarItem setImage:_iconSmallNormal];
-//		[_statusBarItem setAlternateImage:_iconSmallAlaternate];
 		[_statusBarItem setMenu:_statusBarMenu];
-//		[_statusBarItem setHighlightMode:YES];
 	}
 }
 
@@ -539,7 +536,7 @@
 	if (b && _iconToggleTimer) {
 		[_iconToggleTimer invalidate];
 		self.iconToggleTimer = nil;
-		[NSApp setApplicationIconImage:((config.inAbsence) ? _iconAbsence : _iconNormal)];
+		[NSApp setApplicationIconImage:((config.inAbsence && _iconAbsence) ? _iconAbsence : _iconNormal)];
         _statusBarItem.button.image = ((config.inAbsence) ? _iconSmallAbsence : _iconSmallNormal);
 //		[_statusBarItem setImage:((config.inAbsence) ? _iconSmallAbsence : _iconSmallNormal)];
 	}
@@ -599,7 +596,7 @@
         _statusBarItem.button.image = img2;
 	}
 	// Dockアイコン
-	[NSApp setApplicationIconImage:img1];
+	[NSApp setApplicationIconImage:(img1 ?: _iconNormal)];
 }
 
 - (void)checkLogConversion:(BOOL)aStdLog path:(NSString*)aPath

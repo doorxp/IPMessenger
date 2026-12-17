@@ -34,8 +34,6 @@
 static const CGFloat kSendWindowMaximumWidth = 660;
 static const CGFloat kSendWindowScreenWidthRatio = 0.85;
 static const CGFloat kSendWindowScreenHeightRatio = 0.90;
-
-static NSImage*				attachmentImage		= nil;
 static NSDate*				lastTimeOfEntrySent	= nil;
 static NSMutableDictionary*	userListColumns		= nil;
 static NSRecursiveLock*		userListColsLock	= nil;
@@ -1054,12 +1052,6 @@ static NSRecursiveLock*		userListColsLock	= nil;
 	// メッセージ部フォント
 	if (config.sendMessageFont) {
 		[self.messageArea setFont:config.sendMessageFont];
-	}
-
-	// ファイル添付アイコン
-	if (!attachmentImage) {
-		attachmentImage = [[NSImage alloc] initWithContentsOfFile:
-								[[NSBundle mainBundle] pathForResource:@"AttachS" ofType:@"tiff"]];
 	}
 
 	// ファーストレスポンダ設定
