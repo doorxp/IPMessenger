@@ -35,18 +35,18 @@
             <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
             <value key="minSize" type="size" width="571" height="452"/>
             <view key="contentView" autoresizesSubviews="NO" focusRingType="none" horizontalHuggingPriority="253" verticalHuggingPriority="253" horizontalCompressionResistancePriority="754" verticalCompressionResistancePriority="754" translatesAutoresizingMaskIntoConstraints="NO" id="6">
-                <rect key="frame" x="0.0" y="0.0" width="681" height="553"/>
+                <rect key="frame" x="0.0" y="0.0" width="697" height="553"/>
                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                 <subviews>
                     <splitView dividerStyle="thin" translatesAutoresizingMaskIntoConstraints="NO" id="Cc9-iy-kmu">
-                        <rect key="frame" x="10" y="10" width="661" height="491"/>
+                        <rect key="frame" x="10" y="10" width="677" height="491"/>
                         <subviews>
                             <customView autoresizesSubviews="NO" verticalHuggingPriority="752" verticalCompressionResistancePriority="1000" id="243" customClass="SendHeaderView" propertyAccessControl="none">
-                                <rect key="frame" x="0.0" y="0.0" width="661" height="47"/>
+                                <rect key="frame" x="0.0" y="0.0" width="677" height="47"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <subviews>
                                     <searchField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="244">
-                                        <rect key="frame" x="0.0" y="0.0" width="661" height="30"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="677" height="30"/>
                                         <searchFieldCell key="cell" controlSize="large" selectable="YES" editable="YES" borderStyle="bezel" placeholderString="Search Users" bezelStyle="round" id="245">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
@@ -66,18 +66,18 @@
                                 </constraints>
                             </customView>
                             <splitView fixedFrame="YES" dividerStyle="thin" vertical="YES" id="8mi-fN-QKs">
-                                <rect key="frame" x="0.0" y="48" width="661" height="181"/>
+                                <rect key="frame" x="0.0" y="48" width="677" height="181"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <subviews>
                                     <scrollView autoresizesSubviews="NO" focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="749" fixedFrame="YES" autohidesScrollers="YES" horizontalLineScroll="24" horizontalPageScroll="10" verticalLineScroll="24" verticalPageScroll="10" usesPredominantAxisScrolling="NO" id="26">
-                                        <rect key="frame" x="0.0" y="0.0" width="575" height="181"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="591" height="181"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <clipView key="contentView" drawsBackground="NO" copiesOnScroll="NO" id="6d1-Oj-U09">
-                                            <rect key="frame" x="1" y="1" width="573" height="179"/>
+                                            <rect key="frame" x="1" y="1" width="589" height="179"/>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                             <subviews>
                                                 <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" alternatingRowBackgroundColors="YES" autosaveName="SendWindow.UserList" rowHeight="24" headerView="216" id="23">
-                                                    <rect key="frame" x="0.0" y="0.0" width="573" height="162"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="589" height="162"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                     <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
                                                     <color key="gridColor" name="gridColor" catalog="System" colorSpace="catalog"/>
@@ -192,12 +192,12 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                         </scroller>
                                         <tableHeaderView key="headerView" wantsLayer="YES" id="216">
-                                            <rect key="frame" x="0.0" y="0.0" width="573" height="17"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="589" height="17"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                         </tableHeaderView>
                                     </scrollView>
                                     <customView autoresizesSubviews="NO" id="SOq-Ho-Z1Z">
-                                        <rect key="frame" x="576" y="0.0" width="85" height="181"/>
+                                        <rect key="frame" x="592" y="0.0" width="85" height="181"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <subviews>
                                             <stackView autoresizesSubviews="NO" distribution="fill" orientation="vertical" alignment="centerX" spacing="3" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="249.99998474121094" horizontalHuggingPriority="251" horizontalCompressionResistancePriority="751" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zId-rZ-shq">
@@ -257,14 +257,14 @@
                                 </holdingPriorities>
                             </splitView>
                             <scrollView autoresizesSubviews="NO" horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" hasHorizontalScroller="NO" usesPredominantAxisScrolling="NO" id="113">
-                                <rect key="frame" x="0.0" y="230" width="661" height="213"/>
+                                <rect key="frame" x="0.0" y="230" width="677" height="213"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <clipView key="contentView" autoresizesSubviews="NO" id="LaR-B9-33P">
-                                    <rect key="frame" x="1" y="1" width="659" height="211"/>
+                                    <rect key="frame" x="1" y="1" width="675" height="211"/>
                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                     <subviews>
                                         <customView autoresizesSubviews="NO" horizontalHuggingPriority="249" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="112" customClass="SendMessageView">
-                                            <rect key="frame" x="0.0" y="0.0" width="659" height="211"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="675" height="211"/>
                                             <connections>
                                                 <outlet property="delegate" destination="10" id="176"/>
                                                 <outlet property="nextKeyView" destination="10" id="184"/>
@@ -280,7 +280,7 @@
                                     <color key="backgroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 </clipView>
                                 <constraints>
-                                    <constraint firstAttribute="height" constant="213" id="YZp-NV-s8K"/>
+                                    <constraint firstAttribute="width" constant="677" id="lbo-g2-wfD"/>
                                 </constraints>
                                 <edgeInsets key="contentInsets" left="0.0" right="0.0" top="0.0" bottom="0.0"/>
                                 <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" doubleValue="0.17543859779834747" horizontal="YES" id="212">
@@ -288,16 +288,16 @@
                                     <autoresizingMask key="autoresizingMask" flexibleMinY="YES"/>
                                 </scroller>
                                 <scroller key="verticalScroller" wantsLayer="YES" verticalHuggingPriority="750" doubleValue="1" horizontal="NO" id="211">
-                                    <rect key="frame" x="644" y="1" width="16" height="211"/>
+                                    <rect key="frame" x="660" y="1" width="16" height="211"/>
                                     <autoresizingMask key="autoresizingMask" flexibleMinX="YES"/>
                                 </scroller>
                             </scrollView>
                             <customView id="eVx-EP-dT9">
-                                <rect key="frame" x="0.0" y="444" width="661" height="47"/>
+                                <rect key="frame" x="0.0" y="444" width="677" height="47"/>
                                 <autoresizingMask key="autoresizingMask"/>
                                 <subviews>
                                     <stackView distribution="fill" orientation="horizontal" alignment="centerY" spacing="10" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="249.99998474121094" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="k6x-K7-sGJ">
-                                        <rect key="frame" x="0.0" y="0.0" width="661" height="50"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="677" height="50"/>
                                         <subviews>
                                             <button toolTip="相手が封書を開封する際にパスワード入力を強制します" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="751" verticalCompressionResistancePriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="10">
                                                 <rect key="frame" x="-1" y="17" width="46" height="16"/>
@@ -322,10 +322,10 @@
                                                 </connections>
                                             </button>
                                             <customView translatesAutoresizingMaskIntoConstraints="NO" id="e5x-21-vKl">
-                                                <rect key="frame" x="108" y="0.0" width="456" height="50"/>
+                                                <rect key="frame" x="108" y="0.0" width="467" height="50"/>
                                             </customView>
                                             <button horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="751" verticalCompressionResistancePriority="751" translatesAutoresizingMaskIntoConstraints="NO" id="8">
-                                                <rect key="frame" x="568" y="5" width="63" height="40"/>
+                                                <rect key="frame" x="579" y="5" width="63" height="40"/>
                                                 <buttonCell key="cell" type="push" title="Send" bezelStyle="rounded" alignment="center" controlSize="large" enabled="NO" borderStyle="border" inset="2" id="196">
                                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                                     <font key="font" metaFont="system"/>
@@ -339,10 +339,10 @@ DQ
                                                     <outlet property="nextKeyView" destination="23" id="194"/>
                                                 </connections>
                                             </button>
-                                            <button autoresizesSubviews="NO" translatesAutoresizingMaskIntoConstraints="NO" id="188">
-                                                <rect key="frame" x="632" y="11" width="32" height="27"/>
-                                                <buttonCell key="cell" type="bevel" bezelStyle="regularSquare" image="Attach" imagePosition="only" alignment="center" borderStyle="border" id="202">
-                                                    <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                            <button autoresizesSubviews="NO" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="188">
+                                                <rect key="frame" x="639" y="8" width="45" height="32"/>
+                                                <buttonCell key="cell" type="push" bezelStyle="rounded" image="paperclip" catalog="system" imagePosition="overlaps" alignment="center" borderStyle="border" id="202">
+                                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                                     <font key="font" metaFont="system"/>
                                                 </buttonCell>
                                                 <connections>
@@ -568,8 +568,8 @@ DQ
         </menu>
     </objects>
     <resources>
-        <image name="Attach" width="16" height="16"/>
         <image name="NSAddTemplate" width="18" height="16"/>
         <image name="NSRemoveTemplate" width="18" height="4"/>
+        <image name="paperclip" catalog="system" width="15" height="17"/>
     </resources>
 </document>

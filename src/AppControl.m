@@ -39,7 +39,6 @@
 {
 	self = [super init];
 	if (self) {
-		NSBundle* bundle = [NSBundle mainBundle];
 		self.receiveQueue			= [[NSMutableArray alloc] init];
 		self.receiveQueueLock		= [[NSLock alloc] init];
 		self.iconToggleTimer			= nil;
@@ -50,11 +49,17 @@
 		self.lastDockDraggedDate		= nil;
 		self.lastDockDraggedWindow	= nil;
         
-		self.iconSmallNormal			= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_normal" ofType:@"png"]];
-		self.iconSmallNormalReverse	= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_highlight" ofType:@"png"]];
-		self.iconSmallAbsence		= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_normal" ofType:@"png"]];
-		self.iconSmallAbsenceReverse	= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_highlight" ofType:@"png"]];
-		self.iconSmallAlaternate		= [[NSImage alloc] initWithContentsOfFile:[bundle pathForResource:@"menu_alternate" ofType:@"png"]];
+        self.iconSmallNormal            = [NSImage imageNamed:@"MenuIcon"];
+        self.iconSmallNormal.template    = YES;
+        NSImage* tintImg = [_iconSmallNormal copy];
+        [tintImg lockFocus];
+        [[NSColor selectedContentBackgroundColor] set];
+        NSRectFillUsingOperation(NSMakeRect(0, 0, tintImg.size.width, tintImg.size.height), NSCompositingOperationSourceAtop);
+        [tintImg unlockFocus];
+        tintImg.template = NO;
+        self.iconSmallNormalReverse      = tintImg;
+        self.iconSmallAbsence            = _iconSmallNormal;
+        self.iconSmallAbsenceReverse    = _iconSmallNormalReverse;
 	}
 
 	return self;
@@ -281,8 +286,7 @@
 		// ステータスバーアイテムの初期化
 		self.statusBarItem = [NSStatusBar.systemStatusBar statusItemWithLength:NSVariableStatusItemLength];
         _statusBarItem.button.title = @"";
-        _statusBarItem.button.image = _iconNormal;
-        _statusBarItem.button.alternateImage = _iconSmallAlaternate;
+        _statusBarItem.button.image = _iconSmallNormal;
         _statusBarItem.button.cell.highlighted = true;
         
 		[_statusBarItem setMenu:_statusBarMenu];

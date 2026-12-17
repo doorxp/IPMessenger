@@ -11,6 +11,7 @@
 		1D41718130D3834800135DE5 /* AppIcon_AbsenceReverse.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717E30D3834800135DE5 /* AppIcon_AbsenceReverse.icon */; };
 		1D41718230D3834800135DE5 /* AppIcon_Absence.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717D30D3834800135DE5 /* AppIcon_Absence.icon */; };
 		1D41718330D3834800135DE5 /* AppIcon_Reverse.icon in Resources */ = {isa = PBXBuildFile; fileRef = 1D41717F30D3834800135DE5 /* AppIcon_Reverse.icon */; };
+		1D4171A830D3962E00135DE5 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1D4171A730D3962E00135DE5 /* Images.xcassets */; };
 		1D6B287A30245C39009DBD2A /* NoticeDialog.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1D6B287130245C39009DBD2A /* NoticeDialog.xib */; };
 		1D6B287B30245C39009DBD2A /* PortChangeDialog.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1D6B287230245C39009DBD2A /* PortChangeDialog.xib */; };
 		1D6B287C30245C39009DBD2A /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1D6B287030245C39009DBD2A /* MainMenu.xib */; };
@@ -88,9 +89,6 @@
 		F7BC02BD1382522900EDBC81 /* LogConverter.h in Headers */ = {isa = PBXBuildFile; fileRef = F7BC02BB1382522900EDBC81 /* LogConverter.h */; };
 		F7BC02BE1382522900EDBC81 /* LogConverter.m in Sources */ = {isa = PBXBuildFile; fileRef = F7BC02BC1382522900EDBC81 /* LogConverter.m */; };
 		F7C81E72138D7A2E00E329B5 /* Acknowledgement.pdf in Resources */ = {isa = PBXBuildFile; fileRef = F7C81E71138D7A2E00E329B5 /* Acknowledgement.pdf */; };
-		F7E66CA71361A9120014B3D7 /* menu_alternate.png in Resources */ = {isa = PBXBuildFile; fileRef = F7E66CA41361A9120014B3D7 /* menu_alternate.png */; };
-		F7E66CA81361A9120014B3D7 /* menu_highlight.png in Resources */ = {isa = PBXBuildFile; fileRef = F7E66CA51361A9120014B3D7 /* menu_highlight.png */; };
-		F7E66CA91361A9120014B3D7 /* menu_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = F7E66CA61361A9120014B3D7 /* menu_normal.png */; };
 		F7E66CCE1361ABC80014B3D7 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F7E66CC41361ABC80014B3D7 /* Localizable.strings */; };
 /* End PBXBuildFile section */
 
@@ -215,6 +213,7 @@
 		1D41717D30D3834800135DE5 /* AppIcon_Absence.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon_Absence.icon; sourceTree = "<group>"; };
 		1D41717E30D3834800135DE5 /* AppIcon_AbsenceReverse.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon_AbsenceReverse.icon; sourceTree = "<group>"; };
 		1D41717F30D3834800135DE5 /* AppIcon_Reverse.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon_Reverse.icon; sourceTree = "<group>"; };
+		1D4171A730D3962E00135DE5 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		1D6B287530245C39009DBD2A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/ReceiveWindow.strings; sourceTree = "<group>"; };
 		1D6B287630245C39009DBD2A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/SendWindow.strings; sourceTree = "<group>"; };
 		1D6B287730245C39009DBD2A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/PortChangeDialog.strings; sourceTree = "<group>"; };
@@ -308,9 +307,6 @@
 		F7BC02BB1382522900EDBC81 /* LogConverter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LogConverter.h; sourceTree = "<group>"; };
 		F7BC02BC1382522900EDBC81 /* LogConverter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LogConverter.m; sourceTree = "<group>"; };
 		F7C81E71138D7A2E00E329B5 /* Acknowledgement.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = Acknowledgement.pdf; sourceTree = "<group>"; };
-		F7E66CA41361A9120014B3D7 /* menu_alternate.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = menu_alternate.png; sourceTree = "<group>"; };
-		F7E66CA51361A9120014B3D7 /* menu_highlight.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = menu_highlight.png; sourceTree = "<group>"; };
-		F7E66CA61361A9120014B3D7 /* menu_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = menu_normal.png; sourceTree = "<group>"; };
 		F7FA4CA103C5A67300F04150 /* RecvMessage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RecvMessage.h; sourceTree = "<group>"; };
 		F7FA4CA203C5A67300F04150 /* RecvMessage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RecvMessage.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -538,9 +534,7 @@
 				1D41717D30D3834800135DE5 /* AppIcon_Absence.icon */,
 				1D41717E30D3834800135DE5 /* AppIcon_AbsenceReverse.icon */,
 				1D41717F30D3834800135DE5 /* AppIcon_Reverse.icon */,
-				F7E66CA61361A9120014B3D7 /* menu_normal.png */,
-				F7E66CA41361A9120014B3D7 /* menu_alternate.png */,
-				F7E66CA51361A9120014B3D7 /* menu_highlight.png */,
+				1D4171A730D3962E00135DE5 /* Images.xcassets */,
 			);
 			name = Icons;
 			sourceTree = "<group>";
@@ -778,9 +772,7 @@
 				1D41718130D3834800135DE5 /* AppIcon_AbsenceReverse.icon in Resources */,
 				1D41718230D3834800135DE5 /* AppIcon_Absence.icon in Resources */,
 				1D41718330D3834800135DE5 /* AppIcon_Reverse.icon in Resources */,
-				F7E66CA71361A9120014B3D7 /* menu_alternate.png in Resources */,
-				F7E66CA81361A9120014B3D7 /* menu_highlight.png in Resources */,
-				F7E66CA91361A9120014B3D7 /* menu_normal.png in Resources */,
+				1D4171A830D3962E00135DE5 /* Images.xcassets in Resources */,
 				F7E66CCE1361ABC80014B3D7 /* Localizable.strings in Resources */,
 				F7C81E72138D7A2E00E329B5 /* Acknowledgement.pdf in Resources */,
 			);
@@ -1007,7 +999,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 57FN5;
+				CURRENT_PROJECT_VERSION = 57FN6;
 				DEAD_CODE_STRIPPING = YES;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
@@ -1047,7 +1039,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				COMBINE_HIDPI_IMAGES = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 57FN5;
+				CURRENT_PROJECT_VERSION = 57FN6;
 				DEAD_CODE_STRIPPING = YES;
 				GCC_ENABLE_OBJC_EXCEPTIONS = YES;
 				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;

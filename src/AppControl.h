@@ -60,7 +60,6 @@
 @property(nonatomic, strong) NSImage*                 iconSmallNormalReverse;            // 通常時アプリスモールアイコン（反転）
 @property(nonatomic, strong) NSImage*                iconSmallAbsence;                // 不在時アプリスモールアイコン
 @property(nonatomic, strong) NSImage*                iconSmallAbsenceReverse;        // 不在時アプリスモールアイコン（反転）
-@property(nonatomic, strong) NSImage*                iconSmallAlaternate;            // 選択時アプリスモールアイコン
 
 @property(nonatomic, strong) NSDate*                    lastDockDraggedDate;            // 前回Dockドラッグ受付時刻
 @property(nonatomic, strong) SendControl*            lastDockDraggedWindow;            // 前回Dockドラッグ時生成ウィンドウ
